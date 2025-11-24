@@ -1,1 +1,5 @@
+<<<<<<< HEAD
 echo "payment in master"
+=======
+echo "From Payment"
+>>>>>>> feature-payment
